@@ -1,0 +1,71 @@
+{
+  "started_utc": "2026-11-29T13:29:50.667214+00:00",
+  "branch": "both",
+  "hours": 0.25,
+  "budget": {
+    "available_bytes": 2752348160,
+    "available_commit_bytes": 10924408832,
+    "commit_cap_bytes": 268435456,
+    "aggregate_resident_cap_bytes": 268431360,
+    "per_process_resident_bytes": 89477120,
+    "eligible_cpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "estimated_idle_cores": 10.88,
+    "affinity_cpu": 3,
+    "cpu_percent_machine_cap": 6.79,
+    "max_compute_workers": 2,
+    "priority": "idle",
+    "numerical_library_threads": 1
+  },
+  "events": [
+    {
+      "branch": "wielandt",
+      "event": "launch",
+      "pid": 41048
+    },
+    {
+      "branch": "gks2_o3",
+      "event": "launch",
+      "pid": 42408
+    },
+    {
+      "branch": "gks2_o3",
+      "event": "exit",
+      "code": 0
+    },
+    {
+      "branch": "wielandt",
+      "event": "exit",
+      "code": 1
+    },
+    {
+      "branch": "wielandt",
+      "event": "launch",
+      "pid": 36636
+    },
+    {
+      "branch": "wielandt",
+      "event": "exit",
+      "code": 0
+    }
+  ],
+  "status": "complete",
+  "ended_utc": "2026-11-29T13:29:56.786368+00:00",
+  "peak_commit_bytes": 111366144
+}
